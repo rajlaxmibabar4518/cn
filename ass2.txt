@@ -1,0 +1,37 @@
+2) Setting up small computer networks and Hands on networking commands:
+  A) Set up a small wired and wireless network of 2 to 4 computers using Hub/Switch/Access
+  point. It includes installation of LAN Cards, Preparation of Cables/ Installation and Configuration of
+  Access Point, Assigning unique IP addresses and use of ping utility. Hands on for network commands
+  - ping, pathping, ipconfig/ifconfig, arp, netstat, nbtstat, nslookup, route, traceroute/tracert, nmap.
+  B) Switch and Router Configuration using Cisco Packet Tracer and Switch Port Assignment
+
+
+1. ping google.com
+   Purpose: Connectivity testing
+
+2. pathping google.com
+   Purpose: Route and packet-loss analysis
+
+3. ipconfig /all
+   Purpose: Displays IP configuration
+
+4. arp -a
+   Purpose: Displays IP-to-MAC mapping
+
+5. netstat -ano
+   Purpose: Displays network connections and ports
+
+6. nbtstat -n
+   Purpose: Displays NetBIOS information
+
+7. nslookup google.com
+   Purpose: DNS resolution
+
+8. route print
+   Purpose: Displays routing table
+
+9. tracert google.com
+   Purpose: Route tracing
+
+10. nmap -sV scanme.nmap.org
+    Purpose: Network scanning (requires Nmap installation)
