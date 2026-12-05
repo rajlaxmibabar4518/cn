@@ -1,3 +1,6 @@
+// Write a program in C++/JAVA to implement - Unipolar NRZ, Polar NRZ, NRZ Inverted, Bipolar
+// Encoding, Manchester Encoding and Differential Manchester Encoding. 
+
 #include<stdio.h>
 #include<conio.h>
 #include<graphics.h>
